@@ -1799,6 +1799,12 @@
       "kind": "extension function",
       "file": "graph/TreeToolkitBridge.kt",
       "description": "Monoid rerooting on SparseGraph"
+    },
+    {
+      "name": "LinkCutForest",
+      "kind": "class",
+      "file": "tree/LinkCutForest.kt",
+      "description": "Dynamic forest with ordered monoid path aggregation"
     }
   ],
   "files": [
@@ -1895,6 +1901,7 @@
     "geometry/FiniteDoubleGeometry.kt",
     "string/RollingHash.kt",
     "tree/RootedTreeToolkit.kt",
-    "graph/TreeToolkitBridge.kt"
+    "graph/TreeToolkitBridge.kt",
+    "tree/LinkCutForest.kt"
   ]
 }
