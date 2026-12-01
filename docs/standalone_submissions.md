@@ -63,6 +63,7 @@ deterministic, has a single imports section, and contains no package directive.
 | normal-play-games | Explicit impartial games, Nim winning moves and proven subtraction periods |
 | minkowski-sum | Exact convex Minkowski sums with checked coordinates |
 | double-geometry | Exact predicates for finite Double coordinates |
+| link-cut-forest | Dynamic forest and ordered monoid paths |
 | rolling-hash | Double substring fingerprints and collision-verified equality |
 | tree-toolkit | Unweighted diameter, centroid decomposition and connected knapsack |
 | tree-toolkit-graph | Rooted tree toolkit, virtual trees and monoid rerooting on SparseGraph |
