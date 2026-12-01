@@ -179,3 +179,7 @@ See [periodic games and geometry](docs/periodic_games_geometry.md) for `Periodic
 ### Rooted tree toolkit and rolling hashes
 
 See [tree toolkit and rolling hashes](docs/tree_hash.md) for `graph.rootedTree()`, `graph.virtualTreeIndex()`, `graph.rerootingTree()` and `String.rollingHash()`.
+
+### Dynamic forests
+
+See [link-cut forest](docs/link_cut_forest.md) for dynamic topology and ordered monoid paths.
