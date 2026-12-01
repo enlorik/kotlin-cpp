@@ -32,6 +32,7 @@ check_submission virtual_smawk_fps 'virtual-tree,smawk,formal-power-series' tool
 check_submission combinatorics_garner_bitset 'prime-combinatorics,garner,bitset-subset-sum' tools/fixtures/SubmissionCombinatoricsGarnerBitset.kt
 check_submission periodic_geometry 'normal-play-games,minkowski-sum,double-geometry' tools/fixtures/SubmissionPeriodicGamesGeometry.kt
 check_submission tree_hash 'tree-toolkit-graph,rolling-hash' tools/fixtures/SubmissionTreeHash.kt
+check_submission link_cut 'link-cut-forest' tools/fixtures/SubmissionLinkCut.kt
 check_submission dp_games 'dp-optimization,game-theory' tools/fixtures/SubmissionDpGames.kt
 check_submission geometry 'exact-geometry' tools/fixtures/SubmissionGeometry.kt
 check_submission number_theory 'number-theory,ntt' tools/fixtures/SubmissionNumberTheory.kt
