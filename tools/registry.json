@@ -1805,6 +1805,24 @@
       "kind": "class",
       "file": "tree/LinkCutForest.kt",
       "description": "Dynamic forest with ordered monoid path aggregation"
+    },
+    {
+      "name": "OnlineDynamicConnectivity",
+      "kind": "class",
+      "file": "graph/OnlineDynamicConnectivity.kt",
+      "description": "Online connectivity with explicit topology contract"
+    },
+    {
+      "name": "DynamicConnectivity",
+      "kind": "class",
+      "file": "graph/OnlineDynamicConnectivity.kt",
+      "description": "Online connectivity with explicit topology contract"
+    },
+    {
+      "name": "DynamicTopology",
+      "kind": "enum class",
+      "file": "graph/OnlineDynamicConnectivity.kt",
+      "description": "Online connectivity with explicit topology contract"
     }
   ],
   "files": [
@@ -1902,6 +1920,7 @@
     "string/RollingHash.kt",
     "tree/RootedTreeToolkit.kt",
     "graph/TreeToolkitBridge.kt",
-    "tree/LinkCutForest.kt"
+    "tree/LinkCutForest.kt",
+    "graph/OnlineDynamicConnectivity.kt"
   ]
 }
