@@ -110,6 +110,7 @@ MODULES["number-theory"] = ("math/ModularArithmetic.kt", "math/PrimeFactorizatio
 MODULES["ntt"] = ("math/NTT.kt",)
 MODULES["virtual-tree"] = ("tree/VirtualTree.kt",)
 MODULES["smawk"] = ("dp/Smawk.kt",)
+MODULES["matrix-minima-planner"] = ("dp/Smawk.kt", "dp/MatrixMinimaPlanner.kt")
 MODULES["formal-power-series"] = (*MODULES["ntt"], "math/FormalPowerSeries.kt")
 MODULES["prime-combinatorics"] = (*MODULES["number-theory"], "math/PrimeCombinatorics.kt")
 MODULES["garner"] = ("math/ModularArithmetic.kt", "math/Garner.kt")
