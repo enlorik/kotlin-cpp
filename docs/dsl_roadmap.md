@@ -69,3 +69,10 @@ each backend without changing its promises.
 a lawful way to update aggregates. Neither magically determines the fastest
 machine representation. Explicit specialized implementations can coexist
 with those mathematical APIs without pretending all lambdas are equivalent.
+
+## Explainable planning
+
+- [x] Matrix minima planner with explicit structural laws, backend explanation and measured oracle calls.
+- [ ] Layered DP recurrence planner with explicit dependency contracts.
+- [ ] Polynomial operation planner with exactness and modulus contracts.
+- [ ] Graph planner with explicit weight and topology contracts.
