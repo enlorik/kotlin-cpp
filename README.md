@@ -184,6 +184,10 @@ See [tree toolkit and rolling hashes](docs/tree_hash.md) for `graph.rootedTree()
 
 See [link-cut forest](docs/link_cut_forest.md) for dynamic topology and ordered monoid paths.
 
+### Online dynamic connectivity
+
+See [online dynamic connectivity](docs/online_dynamic_connectivity.md) for forest and general graph backends.
+
 ### Explainable matrix minima planner
 
 See [matrix minima planner](docs/matrix_minima_planner.md) for capability-selected exhaustive, divide-and-conquer and SMAWK search.
