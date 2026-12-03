@@ -33,6 +33,7 @@ check_submission combinatorics_garner_bitset 'prime-combinatorics,garner,bitset-
 check_submission periodic_geometry 'normal-play-games,minkowski-sum,double-geometry' tools/fixtures/SubmissionPeriodicGamesGeometry.kt
 check_submission tree_hash 'tree-toolkit-graph,rolling-hash' tools/fixtures/SubmissionTreeHash.kt
 check_submission link_cut 'link-cut-forest' tools/fixtures/SubmissionLinkCut.kt
+check_submission online_connectivity 'online-dynamic-connectivity' tools/fixtures/SubmissionOnlineConnectivity.kt
 check_submission dp_games 'dp-optimization,game-theory' tools/fixtures/SubmissionDpGames.kt
 check_submission geometry 'exact-geometry' tools/fixtures/SubmissionGeometry.kt
 check_submission number_theory 'number-theory,ntt' tools/fixtures/SubmissionNumberTheory.kt

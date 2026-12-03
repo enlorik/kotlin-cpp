@@ -33,8 +33,7 @@ contributions; random trees against O(n²) all-roots brute force.
 - [x] **Offline dynamic connectivity**: add/remove edges, connectivity and
   component-count queries using a segment tree over time
 - [x] Bipartiteness with parity rollback; divide-and-conquer on time
-- [ ] Online dynamic connectivity only with an appropriate dynamic-tree
-  backend, not pretending ordinary DSU can delete edges
+- [x] Online dynamic connectivity with link-cut spanning forest and replacement-edge scans (exact baseline, not polylogarithmic general graph deletion)
 
 **Prove it:** randomized add/remove/query streams against recomputed BFS.
 
