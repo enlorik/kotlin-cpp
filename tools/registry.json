@@ -1805,6 +1805,48 @@
       "kind": "class",
       "file": "tree/LinkCutForest.kt",
       "description": "Dynamic forest with ordered monoid path aggregation"
+    },
+    {
+      "name": "MatrixMinimaLaw",
+      "kind": "class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "MatrixMinimaBackend",
+      "kind": "class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "MatrixMinimaPlan",
+      "kind": "class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "MatrixMinimaResult",
+      "kind": "class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "MatrixMinimaSpec",
+      "kind": "class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "planMatrixMinima",
+      "kind": "function",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "matrixMinima",
+      "kind": "function",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
     }
   ],
   "files": [
@@ -1902,6 +1944,7 @@
     "string/RollingHash.kt",
     "tree/RootedTreeToolkit.kt",
     "graph/TreeToolkitBridge.kt",
-    "tree/LinkCutForest.kt"
+    "tree/LinkCutForest.kt",
+    "dp/MatrixMinimaPlanner.kt"
   ]
 }
