@@ -110,3 +110,5 @@ bash tools/test_submission_builder.sh
 The test suite exercises import hoisting, deduplication, bad inputs and actual
 generated Kotlin programs, including **all modules combined**. CI compiles
 and executes each generated submission with Kotlin 1.9.25.
+
+Matrix minima planner: `matrix-minima-planner` (exhaustive, divide-and-conquer, SMAWK).

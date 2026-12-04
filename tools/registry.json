@@ -1823,6 +1823,48 @@
       "kind": "enum class",
       "file": "graph/OnlineDynamicConnectivity.kt",
       "description": "Online connectivity with explicit topology contract"
+    },
+    {
+      "name": "MatrixMinimaLaw",
+      "kind": "enum class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "MatrixMinimaBackend",
+      "kind": "enum class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "MatrixMinimaPlan",
+      "kind": "class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "MatrixMinimaResult",
+      "kind": "class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "MatrixMinimaSpec",
+      "kind": "class",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "planMatrixMinima",
+      "kind": "function",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
+    },
+    {
+      "name": "matrixMinima",
+      "kind": "function",
+      "file": "dp/MatrixMinimaPlanner.kt",
+      "description": "Explainable matrix minima planning"
     }
   ],
   "files": [
@@ -1921,6 +1963,7 @@
     "tree/RootedTreeToolkit.kt",
     "graph/TreeToolkitBridge.kt",
     "tree/LinkCutForest.kt",
-    "graph/OnlineDynamicConnectivity.kt"
+    "graph/OnlineDynamicConnectivity.kt",
+    "dp/MatrixMinimaPlanner.kt"
   ]
 }
