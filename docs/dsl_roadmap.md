@@ -72,7 +72,7 @@ with those mathematical APIs without pretending all lambdas are equivalent.
 
 ## Explainable planning
 
-- [ ] Matrix minima planner (implemented; pending verified merge).
+- [x] Matrix minima planner (merged in PR #64; all five workflows passed).
 - [ ] Layered DP recurrence planner with explicit dependency contracts.
 - [ ] Polynomial operation planner with exactness and modulus contracts.
 - [ ] Graph planner with explicit weight and topology contracts.
