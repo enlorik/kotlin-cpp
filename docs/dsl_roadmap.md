@@ -74,7 +74,7 @@ with those mathematical APIs without pretending all lambdas are equivalent.
 
 - [x] Matrix minima planner (merged in PR #64; all five workflows passed).
 - [x] Layered DP recurrence planner with explicit dependency contracts (merged in PR #66; all five workflows passed).
-- [ ] Polynomial operation planner with exactness and modulus contracts.
+- [x] Polynomial operation planner with exactness and modulus contracts (merged in PR #67; all five workflows passed).
 - [ ] Graph planner with explicit weight and topology contracts.
 - [ ] Game composition DSL.
 - [ ] Unified complexity estimation.
