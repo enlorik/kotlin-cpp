@@ -139,6 +139,8 @@ MODULES["bounded-palindromes"] = (
     "string/BoundedPalindromeIndex.kt",
 )
 
+MODULES["planner-complexity"] = (*MODULES["complexity-estimation"], *MODULES["matrix-minima-planner"], *MODULES["polynomial-planner"], *MODULES["graph-planner"], "shared/PlannerComplexity.kt")
+
 IMPORT_RE = re.compile(r"^import\s+.+$", re.MULTILINE)
 PACKAGE_RE = re.compile(r"^\s*package\s+\S+", re.MULTILINE)
 FILE_ANNOTATION_RE = re.compile(r"^\s*@file:", re.MULTILINE)
