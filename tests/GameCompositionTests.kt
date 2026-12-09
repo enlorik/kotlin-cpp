@@ -21,12 +21,11 @@ fun main() {
             for (g in graphs) finite(g.size, g.lastIndex) { g[it] }
         }
         check(game.winning == win(start))
-        val move = game.winningMove()
         if (game.winning) {
-            check(move != null)
+            val move = game.winningMove() ?: error("Winning game must have a move")
             check(move.nextState.toInt() in graphs[move.component][start[move.component]])
             check(!win(start.toMutableList().also { it[move.component] = move.nextState.toInt() }))
-        } else check(move == null)
+        } else check(game.winningMove() == null)
     }
     val mixed = composeGames {
         nim(Long.MAX_VALUE)
