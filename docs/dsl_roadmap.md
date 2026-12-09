@@ -76,6 +76,6 @@ with those mathematical APIs without pretending all lambdas are equivalent.
 - [x] Layered DP recurrence planner with explicit dependency contracts (merged in PR #66; all five workflows passed).
 - [x] Polynomial operation planner with exactness and modulus contracts (merged in PR #67; all five workflows passed).
 - [x] Graph planner with explicit weight and topology contracts (merged in PR #68; all five workflows passed).
-- [ ] Game composition DSL.
+- [x] Game composition DSL (merged in PR #69).
 - [ ] Unified complexity estimation.
 - [ ] Automatic differential verification.
