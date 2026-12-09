@@ -37,6 +37,8 @@ check_submission online_connectivity 'online-dynamic-connectivity' tools/fixture
 check_submission matrix_planner 'matrix-minima-planner' tools/fixtures/SubmissionMatrixPlanner.kt
 check_submission layered_dp 'layered-dp-planner' tools/fixtures/SubmissionLayeredDp.kt
 check_submission game_composition 'game-composition' tools/fixtures/SubmissionGameComposition.kt
+check_submission complexity_estimate 'complexity-estimation' tools/fixtures/SubmissionComplexityEstimate.kt
+check_submission planner_complexity 'planner-complexity' tools/fixtures/SubmissionPlannerComplexity.kt
 check_submission dp_games 'dp-optimization,game-theory' tools/fixtures/SubmissionDpGames.kt
 check_submission geometry 'exact-geometry' tools/fixtures/SubmissionGeometry.kt
 check_submission number_theory 'number-theory,ntt' tools/fixtures/SubmissionNumberTheory.kt
