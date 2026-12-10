@@ -46,6 +46,7 @@ check_submission pattern_matching 'kmp-z,aho-corasick' tools/fixtures/Submission
 check_submission knuth_sos 'knuth-dp,subset-transforms' tools/fixtures/SubmissionKnuthSos.kt
 check_submission heavy_light_graph 'heavy-light-graph' tools/fixtures/SubmissionHeavyLightGraph.kt
 check_submission graph_planner 'graph-planner' tools/fixtures/SubmissionGraphPlanner.kt
+check_submission planner_complexity 'planner-complexity' tools/fixtures/SubmissionPlannerComplexity.kt
 check_submission graph 'graph,grid-bfs' tools/fixtures/SubmissionGraph.kt
 check_submission primitive 'sum-segment-tree' tools/fixtures/SubmissionSumSegmentTree.kt
 check_submission advanced 'advanced-binary-search' tools/fixtures/SubmissionAdvancedSearch.kt
@@ -53,7 +54,7 @@ check_submission palindrome 'fast-io,bounded-palindromes' tools/fixtures/Submiss
 
 # Every supported bundle must coexist when combined into one Kotlin file.
 check_submission combined \
-    'fast-io,advanced-binary-search,segment-tree,sum-segment-tree,primitive-long-lazy,primitive-long-index,query-planner,persistent-long-range,segment-tree-beats,grid-bfs,graph,graph-planner,range-index,range-program,online-range-program,bounded-palindromes,wavelet-matrix,li-chao,heavy-light-graph,rerooting-dp,offline-connectivity,parity-connectivity,suffix-array,rolling-hash,tree-toolkit,tree-toolkit-graph,suffix-automaton,palindromic-tree,dp-optimization,game-theory,game-composition,complexity-estimation,normal-play-games,exact-geometry,minkowski-sum,double-geometry,number-theory,prime-combinatorics,garner,bitset-subset-sum,ntt,polynomial-planner,fft,virtual-tree,smawk,layered-dp-planner,formal-power-series,kmp-z,aho-corasick,knuth-dp,subset-transforms' \
+    'fast-io,advanced-binary-search,segment-tree,sum-segment-tree,primitive-long-lazy,primitive-long-index,query-planner,persistent-long-range,segment-tree-beats,grid-bfs,graph,graph-planner,range-index,range-program,online-range-program,bounded-palindromes,wavelet-matrix,li-chao,heavy-light-graph,rerooting-dp,offline-connectivity,parity-connectivity,suffix-array,rolling-hash,tree-toolkit,tree-toolkit-graph,suffix-automaton,palindromic-tree,dp-optimization,game-theory,game-composition,planner-complexity,normal-play-games,exact-geometry,minkowski-sum,double-geometry,number-theory,prime-combinatorics,garner,bitset-subset-sum,ntt,polynomial-planner,fft,virtual-tree,smawk,layered-dp-planner,formal-power-series,kmp-z,aho-corasick,knuth-dp,subset-transforms' \
     tools/fixtures/SubmissionBasics.kt
 
 
