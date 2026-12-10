@@ -6,7 +6,19 @@ fun main() {
         trials = 2000, seed = 71,
         generate = { r -> IntArray(r.nextInt(0, 40)) { r.nextInt(-100, 101) } },
         copyInput = { it.copyOf() },
-        oracle = { a -> a.sortedArray() },
+        oracle = { a ->
+            // Independent insertion-sort oracle for small inputs.
+            for (i in 1 until a.size) {
+                val value = a[i]
+                var j = i
+                while (j > 0 && a[j - 1] > value) {
+                    a[j] = a[j - 1]
+                    j--
+                }
+                a[j] = value
+            }
+            a
+        },
         candidate = { a -> calls++; a.sort(); a },
         equivalent = { a, b -> a.contentEquals(b) },
         describeInput = { it.contentToString() },
@@ -18,8 +30,8 @@ fun main() {
             verifyDifferential(100, 71, { r -> r.nextInt(100) }, { it },
                 { it }, { if (it >= 50) it + 1 else it })
         }.exceptionOrNull()
-        check(error is DifferentialMismatch)
-        return error
+        return error as? DifferentialMismatch
+            ?: throw AssertionError("Expected DifferentialMismatch", error)
     }
     val first = failure()
     val second = failure()
