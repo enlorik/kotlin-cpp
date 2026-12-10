@@ -104,6 +104,7 @@ MODULES["parity-connectivity"] = ("graph/ParityRollback.kt",)
 MODULES["suffix-automaton"] = ("string/SuffixAutomaton.kt",)
 MODULES["palindromic-tree"] = ("string/PalindromicTree.kt",)
 MODULES["dp-optimization"] = ("dp/Optimization.kt",)
+MODULES["complexity-estimation"] = ("shared/ComplexityEstimate.kt",)
 MODULES["game-theory"] = ("game/GameTheory.kt",)
 MODULES["game-composition"] = (*MODULES["game-theory"], "game/GameComposition.kt")
 MODULES["exact-geometry"] = ("geometry/ExactGeometry.kt",)
@@ -137,6 +138,8 @@ MODULES["bounded-palindromes"] = (
     "string/PaintedString.kt",
     "string/BoundedPalindromeIndex.kt",
 )
+
+MODULES["planner-complexity"] = (*MODULES["complexity-estimation"], *MODULES["matrix-minima-planner"], *MODULES["polynomial-planner"], *MODULES["graph-planner"], "shared/PlannerComplexity.kt")
 
 IMPORT_RE = re.compile(r"^import\s+.+$", re.MULTILINE)
 PACKAGE_RE = re.compile(r"^\s*package\s+\S+", re.MULTILINE)
