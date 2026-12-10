@@ -77,5 +77,5 @@ with those mathematical APIs without pretending all lambdas are equivalent.
 - [x] Polynomial operation planner with exactness and modulus contracts (merged in PR #67; all five workflows passed).
 - [x] Graph planner with explicit weight and topology contracts (merged in PR #68; all five workflows passed).
 - [x] Game composition DSL (merged in PR #69).
-- [ ] Unified complexity estimation.
+- [x] Unified complexity estimation (merged in PR #70).
 - [ ] Automatic differential verification.
