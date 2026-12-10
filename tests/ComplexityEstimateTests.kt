@@ -30,5 +30,32 @@ fun main() {
     var total = ComplexityEstimate.of(unit, 0)
     repeat(100000) { total += ComplexityEstimate.of(unit, Long.MAX_VALUE) }
     check(total.quantity == max.multiply(BigInteger.valueOf(100000)))
+
+    // Exercise every planner backend, including empty inputs and overflow.
+    for (law in MatrixMinimaLaw.values()) {
+        val plan = planMatrixMinima(8, 16, law)
+        val expected = when (plan.backend) {
+            MatrixMinimaBackend.EXHAUSTIVE -> 128L
+            MatrixMinimaBackend.DIVIDE_AND_CONQUER -> 72L
+            MatrixMinimaBackend.SMAWK -> 24L
+        }
+        check(plan.workModel(8, 16) == ComplexityEstimate.of(ComplexityUnit.ORACLE_CALLS, expected))
+        check(plan.workModel(0, 0).quantity == BigInteger.ZERO)
+    }
+    check(planPolynomialProduct(0, 10, 7).workModel(0, 10).quantity == BigInteger.ZERO)
+    check(planPolynomialProduct(3, 5, 7).workModel(3, 5).quantity == BigInteger.valueOf(15))
+    check(planPolynomialProduct(32, 32, NTT_MOD).workModel(32, 32).quantity == BigInteger.valueOf(384))
+    for (backend in GraphPathBackend.values()) {
+        val plan = GraphPathPlan(backend, "", "")
+        val expected = when (backend) {
+            GraphPathBackend.DIJKSTRA -> 23L
+            GraphPathBackend.BELLMAN_FORD -> 35L
+            else -> 11L
+        }
+        check(plan.workModel(5, 6).quantity == BigInteger.valueOf(expected))
+        check(plan.workModel(5, 0).quantity == BigInteger.valueOf(5))
+    }
+    check(GraphPathPlan(GraphPathBackend.DIJKSTRA, "", "").workModel(1, Long.MAX_VALUE).quantity ==
+        max.multiply(BigInteger.valueOf(63)).add(BigInteger.ONE))
     println("Complexity estimate tests passed")
 }
