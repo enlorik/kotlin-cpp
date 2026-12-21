@@ -47,6 +47,7 @@ check_submission knuth_sos 'knuth-dp,subset-transforms' tools/fixtures/Submissio
 check_submission heavy_light_graph 'heavy-light-graph' tools/fixtures/SubmissionHeavyLightGraph.kt
 check_submission graph_planner 'graph-planner' tools/fixtures/SubmissionGraphPlanner.kt
 check_submission planner_complexity 'planner-complexity' tools/fixtures/SubmissionPlannerComplexity.kt
+check_submission complexity_estimate 'complexity-estimation' tools/fixtures/SubmissionComplexityEstimate.kt
 check_submission graph 'graph,grid-bfs' tools/fixtures/SubmissionGraph.kt
 check_submission primitive 'sum-segment-tree' tools/fixtures/SubmissionSumSegmentTree.kt
 check_submission advanced 'advanced-binary-search' tools/fixtures/SubmissionAdvancedSearch.kt
